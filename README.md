@@ -221,7 +221,7 @@ $ ./encode-tool list -c base
 ### 核心组件
 
 ```
-encode-decode-tool/
+encode-tool/
 ├── cmd/                    # 命令行入口
 │   └── main.go
 ├── internal/              # 内部包
